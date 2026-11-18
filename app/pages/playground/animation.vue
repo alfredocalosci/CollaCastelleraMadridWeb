@@ -3,9 +3,12 @@
     <!-- Tall track: the sticky section stays in view while the track scrolls past (pure CSS pinning) -->
     <div
       ref="trackEl"
-      :style="{ height: `calc(90vh + ${SCROLL_PER_STEP * steps.length}px)` }"
+      :style="{ height: `calc(${sectionHeight} + ${SCROLL_PER_STEP * steps.length}px)` }"
     >
-      <section class="sticky top-0 h-[90vh] flex items-center justify-center overflow-hidden">
+      <section
+        class="sticky top-0 flex items-start justify-center overflow-hidden"
+        :style="{ height: sectionHeight, paddingTop: HEADER_H }"
+      >
         <!-- Layer 1: animated background colour, on its own compositor layer -->
         <div
           ref="bgEl"
@@ -98,7 +101,7 @@
               v-for="(step, i) in steps"
               :key="i"
               :ref="(el) => (textEls[i] = el as HTMLElement)"
-              class="col-start-1 row-start-1"
+              class="col-start-1 row-start-1  px-6 lg:px-0"
               :class="{ invisible: i > 0 }"
             >
               <p class="leading-none">
@@ -137,6 +140,12 @@
 // Data lives in app/utils/animationSteps.ts and app/utils/textPresets.ts,
 // the timeline and scroll logic in app/composables/useScrollScene.ts (all auto-imported)
 const steps = ANIMATION_STEPS
+
+// Section height = fixed header + stage (16:9, capped at max-w-240 = 60rem) + buffer for the nav dots
+const HEADER_H = '3rem'
+const NAV_BUFFER = '5rem'
+const STAGE_MAX_W = '60rem'
+const sectionHeight = `calc(${HEADER_H} + min(${STAGE_MAX_W}, 100vw) * 9 / 16 + ${NAV_BUFFER})`
 const artwork = ARTWORK_RENDER
 
 const trackEl = ref<HTMLElement | null>(null)
