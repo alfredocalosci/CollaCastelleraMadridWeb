@@ -1,12 +1,12 @@
 <template>
   <div class="w-full">
     <!-- Tall track: the sticky section stays in view while the track scrolls past (pure CSS pinning) -->
-    <div
-      ref="trackEl"
-      :style="{ height: `calc(${sectionHeight} + ${SCROLL_PER_STEP * steps.length}px)` }"
-    >
+    <div ref="trackEl">
+      <!-- Sticky wrapper = animation + article: the article is visible from the start below the stage,
+           stays pinned with it, and its lower part is revealed once the pin ends -->
+      <div class="sticky top-0">
       <section
-        class="sticky top-0 flex items-start justify-center overflow-hidden"
+        class="relative flex items-start justify-center overflow-hidden"
         :style="{ height: sectionHeight, paddingTop: HEADER_H }"
       >
         <!-- Layer 1: animated background colour, on its own compositor layer -->
@@ -107,7 +107,7 @@
               <p class="leading-none">
                 {{ step.text.line1 }}
               </p>
-              <p class="text-4xl font-extrabold leading-none -mt-3">
+              <p class="text-2xl lg:text-4xl font-extrabold leading-none -mt-3">
                 {{ step.text.line2 }}
               </p>
             </div>
@@ -128,11 +128,14 @@
           />
         </nav>
       </section>
-    </div>
 
-    <article class="p-6 min-h-screen">
-      <p>article text</p>
-    </article>
+      <article class="p-6 min-h-screen">
+        <p>article text</p>
+      </article>
+      </div>
+      <!-- Spacer: the extra scroll distance during which the wrapper stays pinned -->
+      <div :style="{ height: `${SCROLL_PER_STEP * steps.length}px` }" />
+    </div>
   </div>
 </template>
 

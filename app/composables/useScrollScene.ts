@@ -74,7 +74,7 @@ export function useScrollScene({ steps, track, bg, circles, art, texts, image }:
       trigger = ScrollTrigger.create({
         trigger: track.value,
         start: 'top top',
-        end: 'bottom bottom',
+        end: () => `+=${steps.length * SCROLL_PER_STEP}`,
         onUpdate: (self) => {
           const scrolled = self.scroll() - self.start
           const target = Math.max(0, Math.min(steps.length - 1, Math.floor(scrolled / SCROLL_PER_STEP)))
