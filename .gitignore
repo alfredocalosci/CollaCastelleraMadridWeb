@@ -24,3 +24,5 @@ logs
 !.env.example
 
 pnpm-lock.yaml
+# Rendered animation exports
+exports

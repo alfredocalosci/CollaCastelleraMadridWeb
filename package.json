@@ -7,7 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "build:artwork": "node scripts/build-artwork.mjs",
-    "preview": "nuxt preview"
+    "preview": "nuxt preview",
+    "export:anim10": "node scripts/export-animation10.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.10.0",
@@ -23,7 +24,8 @@
   "devDependencies": {
     "@types/d3": "^7.4.3",
     "@types/node": "^26.2.0",
-    "@yuta-inoue-ph/nuxt-vcalendar": "^1.1.4"
+    "@yuta-inoue-ph/nuxt-vcalendar": "^1.1.4",
+    "playwright-core": "^1.65.1"
   },
   "allowScripts": {
     "better-sqlite3@12.8.0": true
