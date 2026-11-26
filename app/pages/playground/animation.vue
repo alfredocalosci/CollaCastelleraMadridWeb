@@ -96,7 +96,7 @@
 
           <!-- Layer 3: real HTML text, one block per step stacked in the same grid cell.
                Every block stays in the DOM (crawlable); inactive ones are only visibility:hidden -->
-          <div class="absolute inset-0  pt-6 text-white font-display uppercase grid content-start will-change-transform">
+          <div class="absolute inset-0  pt-12 text-white font-display uppercase grid content-start will-change-transform">
             <div
               v-for="(step, i) in steps"
               :key="i"
@@ -104,12 +104,14 @@
               class="col-start-1 row-start-1  px-6 lg:px-0"
               :class="{ invisible: i > 0 }"
             >
+            
               <p class="leading-none">
                 {{ step.text.line1 }}
               </p>
-              <p class="text-2xl lg:text-4xl font-extrabold leading-none -mt-3">
+               <p class="text-2xl lg:text-7xl font-extrabold leading-none -mt-4">
                 {{ step.text.line2 }}
               </p>
+             
             </div>
           </div>
         </div>

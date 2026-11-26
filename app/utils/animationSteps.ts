@@ -100,7 +100,7 @@ export const ANIMATION_STEPS: AnimationStep[] = [
   ),
   // f4
   frame('#118BA1',
-    { line1: 'en 2027 ', line2: 'cumplimos', anim: 'lines-up' },
+    { line1: 'en 2027 cumplimos', line2: '', anim: 'lines-up' },
     c(1004.5, 441.5, 209.5, '#FFFFFF'),
     c(1004.5, 441.5, 53.5, '#118BA1'),
   ),
