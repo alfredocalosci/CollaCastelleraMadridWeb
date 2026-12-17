@@ -13,6 +13,7 @@
 
         <p>No es esta una actividad cualquiera, pues transmite unos valores de solidaridad, de esfuerzo individual y colectivo y especialmente de integración que permiten que formen parte de las collas desde gente que lleva toda la vida en un pueblo o ciudad, hasta gente llegada de la emigración de otras regiones o países, en perfecta armonía, siendo en la mayoría de los casos familias enteras y gente de todas las edades, desde niños pequeños a gente mayor, las que forman parte de cada colla.</p>
       </article>
+      
       <article >
         
         <p>Forman parte de la <em>Colla</em> personas de distintas edades, sexo y orígenes aplicando los valores del mundo casteller: <em>Força, Equilibri, Valor i Seny</em> (Fuerza, Equilibrio, Valor y Prudencia o Sentido Común).</p>
@@ -94,6 +95,7 @@
               <p class="border-t border-gray-300 pt-1 mt-2 text-gray-400">Gatos de Madrid</p>
             </div>
 
+            <!--
             <UButton
               to="https://collacastellerademadrid.net/pinyator/Apuntat.php?reset=1"
               target="_blank" rel="noopener noreferrer"
@@ -102,6 +104,7 @@
               size="xl"
               class="bg-rosso-500 hover:bg-black transition-colors duration-300 text-white  shadow-lg w-full uppercase font-display cursor-pointer mb-12 md:mb-0"
             >APÚNTATE EN PINYATOR</UButton>
+            -->
         </div>
 
         <!-- ensayo next-->

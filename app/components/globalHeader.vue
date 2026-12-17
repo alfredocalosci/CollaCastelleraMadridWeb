@@ -26,8 +26,17 @@
             <!--
             <li><NuxtLink to="/colla">la colla</NuxtLink></li>
             <li><a href="#contacto">media</a></li>
-            -->
+           
             <li><a href="https://collacastellerademadrid.net/pinyator/Apuntat.php?reset=1" target="_blank" class="text-gray-100 italic">pinyator</a></li>
+            -->
+
+            <li>
+              <a
+                href="https://cerclecatala-madrid.net/es/hazte-socio/"
+                target="_blank"
+                class="text-gray-100 italic"
+              >Hazte socio/a</a>
+            </li>
 
           </ul>
         </nav>
